@@ -49,7 +49,7 @@ The goal binds to `package`. Each target's command is: compiler, `args`, the tar
 - A target's `output` is relative to the project folder unless absolute. Its `args` come after the shared ones, e.g. `<arg>-target</arg><arg>x86_64-linux-gnu</arg>` for `zig cc`.
 - `-Dteavmc.targets=x86_64,arm64` builds only those targets; `-Dteavmc.skip=true` skips the goal.
 
-A complete setup, with Windows (llvm-mingw, two architectures) and Linux (zig cc, cross-compiled) profiles, is [jr](https://github.com/jarrunner/jr)'s `jr/pom.xml`.
+A complete setup, with Windows (llvm-mingw, two architectures), macOS (Apple clang) and Linux (zig cc, cross-compiled) profiles, is [jr](https://github.com/jarrunner/jr)'s [`pom.xml`](https://github.com/jarrunner/jr/blob/main/pom.xml).
 
 ## Licence
 
